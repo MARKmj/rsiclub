@@ -1,0 +1,1720 @@
+TY  - GEN
+AU  - Irving John Good
+TI  - Speculations Concerning the First Ultraintelligent Machine
+PY  - 1966
+DO  - 10.1016/s0065-2458(08)60418-0
+UR  - https://doi.org/10.1016/s0065-2458(08)60418-0
+KW  - 理论根基
+N1  - 智能爆炸假说依赖哪些前提？
+ER  - 
+
+TY  - GEN
+AU  - Jürgen Schmidhuber
+TI  - Gödel Machines: Fully Self-referential Optimal Universal Self-improvers
+PY  - 2007
+DO  - 10.1007/978-3-540-68677-4_7
+UR  - https://doi.org/10.1007/978-3-540-68677-4_7
+KW  - 理论根基
+N1  - 系统如何证明修改自身值得执行？
+ER  - 
+
+TY  - GEN
+AU  - Eric Nivel
+AU  - Kristinn R. Þórisson
+AU  - Bas R. Steunebrink
+AU  - Haris Dindo
+AU  - Giovanni Pezzulo
+AU  - Manuel Rodríguez
+AU  - Carlos Hernández
+AU  - Dimitri Ognibene
+AU  - Jürgen Schmidhuber
+AU  - Ricardo Sanz
+AU  - Helgi Páll Helgason
+AU  - Antonio Chella
+AU  - Gudberg Konrad Jonsson
+TI  - Bounded Recursive Self-Improvement
+PY  - 2013
+DO  - 10.48550/arxiv.1312.6764
+UR  - https://arxiv.org/abs/1312.6764
+KW  - 理论根基
+N1  - 资源上限如何约束递归深度？
+ER  - 
+
+TY  - GEN
+AU  - Mingguang Chen
+AU  - Licheng Wang
+AU  - Bo Qu
+TI  - Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops
+PY  - 2026
+DO  - 10.48550/arxiv.2607.07663
+UR  - https://arxiv.org/abs/2607.07663
+KW  - 理论根基
+N1  - 从局部修订到自主研究有哪些分界？
+ER  - 
+
+TY  - GEN
+AU  - Hao Wu
+AU  - Fan Xu
+AU  - Fan Zhang
+AU  - Zhipeng Xu
+AU  - Yantao Zhang
+AU  - Yinghui Li
+AU  - Yizhou Zhao
+AU  - Penghao Zhao
+AU  - Weiran Yao
+AU  - Zengxiang Li
+AU  - Yuan Gao
+AU  - Zhangyang Gao
+AU  - Hanbin Wang
+AU  - Ruihan Tao
+AU  - Wenjie Wang
+AU  - Qi Li
+AU  - Junfeng Fang
+AU  - Xingjun Ma
+AU  - Qiankun Li
+AU  - Xiao Luo
+AU  - Yefeng Zheng
+AU  - Zhiwei Liu
+AU  - Stephen Wang
+AU  - Kun Wang
+AU  - Yang Liu
+AU  - Yugang Jiang
+AU  - Liang Wang
+AU  - Nan Liu
+AU  - Philip S. Yu
+AU  - Caiming Xiong
+AU  - Qiang Yang
+AU  - Qingsong Wen
+TI  - Recursive Self-Improvement in AI: A Survey
+PY  - 2026
+DO  - 10.20944/preprints202609.2680.v1
+UR  - https://doi.org/10.20944/preprints202609.2680.v1
+KW  - 理论根基
+N1  - 不同研究如何定义递归？
+ER  - 
+
+TY  - GEN
+AU  - Yi Duan
+AU  - Ying Liu
+AU  - Zirui Tang
+AU  - Haodong Chen
+AU  - Jun Zhou
+AU  - Yumou Liu
+AU  - Xu BangRui
+AU  - Yukai Wu
+AU  - Sidi Chen
+AU  - Yuhan Zhou
+AU  - Haoyu Wang
+AU  - Xiaoyou Yu
+AU  - Shaokun Han
+AU  - Xuzhou Zhu
+AU  - Le Zhou
+AU  - Bolin Lu
+AU  - Wei Zhou
+AU  - Jiachen Liu
+AU  - Nuozhou Fang
+AU  - Jiaxin Tian
+AU  - Ruoyu Chen
+AU  - Yuxuan Li
+AU  - Kai Zuo
+AU  - Kaiyan Zhang
+AU  - Qianyu Yang
+AU  - Zijie Wang
+AU  - 黎国樑
+AU  - Conghui He
+AU  - Zhiyuan Liu
+AU  - Bowen Zhou
+AU  - Zhiyuan Liu
+AU  - Zhoufutu Wen
+AU  - Jihua Kang
+AU  - Xuanhe Zhou
+AU  - Fan Wu
+TI  - The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement
+PY  - 2026
+DO  - 10.48550/arxiv.2609.11873
+UR  - https://arxiv.org/abs/2609.11873
+KW  - 理论根基
+N1  - 怎样判断改进器本身发生了变化？
+ER  - 
+
+TY  - GEN
+AU  - Tom Cunningham
+AU  - Lukas Althoff
+AU  - Basil Halperin
+AU  - Brian Jabarian
+AU  - Andrew Koh
+AU  - Arjun Ramani
+AU  - Philip Trammell
+AU  - Parker Whitfill
+AU  - Cheryl Wu
+TI  - The Economics of Recursive Self-Improvement
+PY  - 2026
+DO  - 10.48550/arxiv.2609.15802
+UR  - https://arxiv.org/abs/2609.15802
+KW  - 理论根基
+N1  - 算力成本如何影响改进收益？
+ER  - 
+
+TY  - GEN
+AU  - Jürgen Schmidhuber
+AU  - Jieyu Zhao
+AU  - Nicol N. Schraudolph
+TI  - Reinforcement Learning with Self-Modifying Policies
+PY  - 1998
+DO  - 10.1007/978-1-4615-5529-2_12
+UR  - https://doi.org/10.1007/978-1-4615-5529-2_12
+KW  - 理论根基
+N1  - 策略能否修改自己的学习规则？
+ER  - 
+
+TY  - GEN
+AU  - Bas R. Steunebrink
+AU  - Jürgen Schmidhuber
+TI  - A Family of Gödel Machine Implementations
+PY  - 2011
+DO  - 10.1007/978-3-642-22887-2_29
+UR  - https://doi.org/10.1007/978-3-642-22887-2_29
+KW  - 理论根基
+N1  - 同一理论有哪些可实现的形式？
+ER  - 
+
+TY  - GEN
+AU  - Vincent Conitzer
+TI  - Is Recursive Self-Improvement Safe?
+PY  - 2026
+DO  - 10.48550/arxiv.2611.10261
+UR  - https://arxiv.org/abs/2611.10261
+KW  - 理论根基
+N1  - 如何检验连续修改的安全性？
+ER  - 
+
+TY  - GEN
+AU  - Eric Zelikman
+AU  - Eliana Lorch
+AU  - Lester W. Mackey
+AU  - Adam Tauman Kalai
+TI  - Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation
+PY  - 2024
+DO  - 10.52202/087200-0097
+UR  - https://doi.org/10.52202/087200-0097
+KW  - 递归机制
+N1  - 优化器能否改写自身的优化程序？
+ER  - 
+
+TY  - GEN
+AU  - Jenny Zhang
+AU  - Shengran Hu
+AU  - Cong Lu
+AU  - Robert Lange
+AU  - Jeff Clune
+TI  - Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents
+PY  - 2025
+DO  - 10.70777/si.v2i3.15063
+UR  - https://doi.org/10.70777/si.v2i3.15063
+KW  - 递归机制
+N1  - 怎样从历史版本选择下一轮修改对象？
+ER  - 
+
+TY  - GEN
+AU  - Xunjian Yin
+AU  - Xinyi Wang
+AU  - Liangming Pan
+AU  - Lin Li
+AU  - Xiaojun Wan
+AU  - William Yang Wang
+TI  - Gödel Agent: A Self-Referential Agent Framework for Recursively Self-Improvement
+PY  - 2025
+DO  - 10.18653/v1/2025.acl-long.1354
+UR  - https://doi.org/10.18653/v1/2025.acl-long.1354
+KW  - 递归机制
+N1  - 智能体能修改自身的哪些组件？
+ER  - 
+
+TY  - GEN
+AU  - Dhruv Srikanth
+AU  - Bingchen Zhao
+AU  - Dixing Xu
+AU  - Yuxiang Wu
+AU  - Zheng‐Yao Jiang
+TI  - Recursive self-improvement of AI research agents
+PY  - 2026
+DO  - 10.48550/arxiv.2609.26457
+UR  - https://arxiv.org/abs/2609.26457
+KW  - 递归机制
+N1  - 如何测量研究智能体下一轮的研发能力？
+ER  - 
+
+TY  - GEN
+AU  - Hyunin Lee
+AU  - Jinglue Xu
+AU  - Jeffrey Seely
+AU  - Donghyun Lee
+AU  - Matei Zaharia
+AU  - Yujin Tang
+TI  - Recursive Harness Self-Improvement
+PY  - 2026
+DO  - 10.48550/arxiv.2607.15524
+UR  - https://arxiv.org/abs/2607.15524
+KW  - 递归机制
+N1  - 运行框架中哪些改动会保留至下一轮？
+ER  - 
+
+TY  - GEN
+AU  - Peng Xia
+AU  - Rujun Han
+AU  - Zifeng Wang
+AU  - Yanfei Chen
+AU  - Yufan Zhuang
+AU  - Yoonho Lee
+AU  - Chengsong Huang
+AU  - Han Yu
+AU  - Zhongying CuiZhu
+AU  - Yifei Ming
+AU  - Huaxiu Yao
+AU  - Salih Burak Gokturk
+AU  - Tomas Pfister
+AU  - Chen-Yu Lee
+TI  - RRSI: Regularized Recursive Self-Improvement of Agent Harnesses
+PY  - 2026
+DO  - 10.48550/arxiv.2609.24972
+UR  - https://arxiv.org/abs/2609.24972
+KW  - 递归机制
+N1  - 怎样限制框架更新幅度？
+ER  - 
+
+TY  - GEN
+AU  - Tong Zheng
+AU  - Xidong Wu
+AU  - Zheng Zhang
+AU  - Zhankui He
+AU  - Chaoyi Zhang
+AU  - Benjamin Coleman
+AU  - Ruoqiao Wei
+AU  - Di Bai
+AU  - Haolin Liu
+AU  - Rui Liu
+AU  - Xue Wang
+AU  - Yue Zhuan
+AU  - Wang-Cheng Kang
+AU  - Renkai Xiang
+AU  - Heng Huang
+AU  - Xinwu Cheng
+AU  - Yunsong Guo
+TI  - Dream-RSI: Recursive Self-Improvement through Evolving Worlds
+PY  - 2026
+DO  - 10.48550/arxiv.2609.14858
+UR  - https://arxiv.org/abs/2609.14858
+KW  - 递归机制
+N1  - 训练环境与智能体同步变化时如何归因？
+ER  - 
+
+TY  - GEN
+AU  - Peidong Wang
+AU  - Ying Chang
+AU  - Zhiming Ma
+AU  - Lirong Che
+AU  - Zihao Liu
+AU  - Xiaocui Yang
+AU  - Shi Feng
+AU  - Daqi Liu
+AU  - Yuzhe Yang
+AU  - Xu Cao
+AU  - Chuang Wang
+AU  - Jian Su
+AU  - Daling Wang
+TI  - AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents
+PY  - 2026
+DO  - 10.48550/arxiv.2610.20474
+UR  - https://arxiv.org/abs/2610.20474
+KW  - 递归机制
+N1  - 什么信号触发一次改进？
+ER  - 
+
+TY  - GEN
+AU  - Alex Iacob
+AU  - Andrej Jovanovic
+AU  - William F. Shen
+AU  - Daniel Burkhardt
+AU  - Meghdad Kurmanji
+AU  - Nurbek Tastan
+AU  - Lorenzo Sani
+AU  - Niccolò Alberto Elia Venanzi
+AU  - Jiayi Nie
+AU  - Ambroise Odonnat
+AU  - Zeyu Cao
+AU  - Bill Marino
+AU  - Xinchi Qiu
+AU  - Rika Antonova
+AU  - Nicholas D. Lane
+TI  - The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators
+PY  - 2026
+DO  - 10.48550/arxiv.2606.26294
+UR  - https://arxiv.org/abs/2606.26294
+KW  - 递归机制
+N1  - 评估器与智能体同步演化时谁提供外部标准？
+ER  - 
+
+TY  - GEN
+AU  - Xin Yu
+AU  - Fei Xia
+AU  - Jiaqi Pan
+AU  - Y Tang
+AU  - Chengzhi Liu
+AU  - Adams Yu
+AU  - Sicong Jiang
+AU  - Yanfei Chen
+AU  - Lingzhou Xue
+AU  - Ting Yu
+TI  - Self-Improvement Memory Enables Continual Recursive Self-Improvement
+PY  - 2026
+DO  - 10.48550/arxiv.2611.18856
+UR  - https://arxiv.org/abs/2611.18856
+KW  - 递归机制
+N1  - 如何保存对改进过程本身的经验？
+ER  - 
+
+TY  - GEN
+AU  - Zihan Chen
+AU  - Di Zhu
+AU  - Lei Nico Zheng
+TI  - Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims
+PY  - 2026
+DO  - 10.48550/arxiv.2610.27610
+UR  - https://arxiv.org/abs/2610.27610
+KW  - 递归验证
+N1  - 论文评估的是最终产物还是改进过程？
+ER  - 
+
+TY  - GEN
+AU  - Fanqing Meng
+AU  - Lingxiao Du
+AU  - Haocheng Lu
+AU  - Qiguang Chen
+AU  - Ziqi Zhao
+AU  - Zijian Wu
+AU  - Jiayuan Zhuo
+AU  - Mengkang Hu
+AU  - Michael Qizhe Shieh
+TI  - RSIGym: A Flexible Environment for Recursive Self-Improvement
+PY  - 2026
+DO  - 10.48550/arxiv.2610.10310
+UR  - https://arxiv.org/abs/2610.10310
+KW  - 递归验证
+N1  - 如何在统一环境比较不同改进器？
+ER  - 
+
+TY  - GEN
+AU  - Zihe Gao
+AU  - Zhengling Qi
+AU  - Yifan Cui
+TI  - Trustworthy Recursive Self-Improvement with Statistical Guarantees
+PY  - 2026
+DO  - 10.48550/arxiv.2611.10787
+UR  - https://arxiv.org/abs/2611.10787
+KW  - 递归验证
+N1  - 统计保证依赖哪些假设？
+ER  - 
+
+TY  - GEN
+AU  - Fanqing Meng
+AU  - Lingxiao Du
+AU  - Qiguang Chen
+AU  - Ziqi Zhao
+AU  - Haocheng Lu
+AU  - Mengkang Hu
+AU  - Michael Qizhe Shieh
+TI  - RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement
+PY  - 2026
+DO  - 10.48550/arxiv.2607.25886
+UR  - https://arxiv.org/abs/2607.25886
+KW  - 递归验证
+N1  - 如何隔离数据选择对研究结果的贡献？
+ER  - 
+
+TY  - GEN
+AU  - Sibo Zhu
+AU  - Shicheng Fan
+AU  - Xinyue Wang
+AU  - Wenyi Wu
+AU  - Kun Zhou
+AU  - Biwei Huang
+TI  - RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments
+PY  - 2026
+DO  - 10.48550/arxiv.2609.15364
+UR  - https://arxiv.org/abs/2609.15364
+KW  - 递归验证
+N1  - 新环境能否排除记忆旧答案的影响？
+ER  - 
+
+TY  - GEN
+AU  - Hyunin Lee
+AU  - Jinglue Xu
+AU  - Jeffrey Seely
+AU  - Donghyun Lee
+AU  - Somayeh Sojoudi
+AU  - Matei Zaharia
+AU  - Yujin Tang
+TI  - Recursive Self-Improvement through Multi-Agent Self-Supervision
+PY  - 2026
+DO  - 10.48550/arxiv.2610.12176
+UR  - https://arxiv.org/abs/2610.12176
+KW  - 递归验证
+N1  - 多个智能体是否会强化共同偏差？
+ER  - 
+
+TY  - GEN
+AU  - Shuhan Xue
+AU  - Jianyuan Zhong
+AU  - Ziyuan Nan
+AU  - Wenbin Li
+AU  - Zhaochen Yu
+AU  - Jinchao Ding
+AU  - Qiang Gao
+AU  - Pengyu Zhan
+AU  - Yuntong Zhang
+AU  - Tian Cheng
+AU  - Zhenfei Yin
+AU  - Yingcheng Charles Wu
+AU  - Ling Yang
+TI  - ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents
+PY  - 2026
+DO  - 10.48550/arxiv.2609.17523
+UR  - https://arxiv.org/abs/2609.17523
+KW  - 递归验证
+N1  - 嵌套循环中怎样分别计算成本？
+ER  - 
+
+TY  - GEN
+AU  - InfraRSI Team
+AU  - Yuchuan Tian
+AU  - Haocheng Mei
+AU  - Ye Yuan
+AU  - Chao Xu
+AU  - Boxun Li
+AU  - Guohao Dai
+AU  - Kai Han
+AU  - Allen Chen
+AU  - Yunhe Wang
+AU  - Yu Wang
+TI  - InfraRSI: Harnessing Recursive Self-Improvement for Training Infrastructure
+PY  - 2026
+DO  - 10.48550/arxiv.2611.11558
+UR  - https://arxiv.org/abs/2611.11558
+KW  - 递归验证
+N1  - 训练基础设施提速是否带来更多有效实验？
+ER  - 
+
+TY  - GEN
+AU  - Kairui Hu
+AU  - Siyuan Hu
+AU  - Fangzhou Hong
+AU  - Zhaoxi Chen
+AU  - Ziwei Liu
+TI  - Embodied Turing Machines: Stateful Code for Robot Recursive Self-Improvement
+PY  - 2026
+DO  - 10.48550/arxiv.2610.12369
+UR  - https://arxiv.org/abs/2610.12369
+KW  - 递归验证
+N1  - 代码状态如何跨任务保留？
+ER  - 
+
+TY  - GEN
+AU  - Haoran Lang
+AU  - Haotao Lu
+AU  - Shiyu Sang
+AU  - Haoyang Luo
+AU  - Chen Guo
+AU  - Qun Li
+AU  - Jingyi Yu
+AU  - Ye Shi
+AU  - Jingya Wang
+TI  - EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation
+PY  - 2026
+DO  - 10.48550/arxiv.2609.38905
+UR  - https://arxiv.org/abs/2609.38905
+KW  - 递归验证
+N1  - 用多少新样本才能适应环境变化？
+ER  - 
+
+TY  - GEN
+AU  - Chelsea Finn
+AU  - Pieter Abbeel
+AU  - Sergey Levine
+TI  - Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks
+PY  - 2017
+DO  - 10.48550/arxiv.1703.03400
+UR  - https://arxiv.org/abs/1703.03400
+KW  - 元学习与搜索
+N1  - 跨市场少样本适应应如何划分任务？
+ER  - 
+
+TY  - GEN
+AU  - Timothy M. Hospedales
+AU  - Antreas Antoniou
+AU  - Paul Micaelli
+AU  - Amos J. Storkey
+TI  - Meta-Learning in Neural Networks: A Survey
+PY  - 2021
+DO  - 10.1109/tpami.2021.3079209
+UR  - https://doi.org/10.1109/tpami.2021.3079209
+KW  - 元学习与搜索
+N1  - 元学习方法可以按哪些维度分类？
+ER  - 
+
+TY  - GEN
+AU  - Alex Nichol
+AU  - Joshua Achiam
+AU  - John Schulman
+TI  - On First-Order Meta-Learning Algorithms
+PY  - 2018
+DO  - 10.48550/arxiv.1803.02999
+UR  - https://arxiv.org/abs/1803.02999
+KW  - 元学习与搜索
+N1  - 简化梯度计算牺牲了什么？
+ER  - 
+
+TY  - GEN
+AU  - Aravind Rajeswaran
+AU  - Chelsea Finn
+AU  - Sham M. Kakade
+AU  - Sergey Levine
+TI  - Meta-Learning with Implicit Gradients
+PY  - 2019
+DO  - 10.48550/arxiv.1909.04630
+UR  - https://arxiv.org/abs/1909.04630
+KW  - 元学习与搜索
+N1  - 内外两层优化如何分工？
+ER  - 
+
+TY  - GEN
+AU  - Sepp Hochreiter
+AU  - A. Steven Younger
+AU  - Peter R. Conwell
+TI  - Learning to Learn Using Gradient Descent
+PY  - 2001
+DO  - 10.1007/3-540-44668-0_13
+UR  - https://doi.org/10.1007/3-540-44668-0_13
+KW  - 元学习与搜索
+N1  - 学习规则怎样通过梯度更新？
+ER  - 
+
+TY  - GEN
+AU  - Sewon Min
+AU  - Mike Lewis
+AU  - Luke S. Zettlemoyer
+AU  - Hannaneh Hajishirzi
+TI  - MetaICL: Learning to Learn In Context
+PY  - 2022
+DO  - 10.18653/v1/2022.naacl-main.201
+UR  - https://doi.org/10.18653/v1/2022.naacl-main.201
+KW  - 元学习与搜索
+N1  - 上下文示例如何影响新任务适应？
+ER  - 
+
+TY  - GEN
+AU  - Barret Zoph
+AU  - Quoc Viet Le
+TI  - Neural Architecture Search with Reinforcement Learning
+PY  - 2016
+DO  - 10.48550/arxiv.1611.01578
+UR  - https://arxiv.org/abs/1611.01578
+KW  - 元学习与搜索
+N1  - 搜索策略如何选择候选架构？
+ER  - 
+
+TY  - GEN
+AU  - Liam Li
+AU  - Ameet Talwalkar
+TI  - Random Search and Reproducibility for Neural Architecture Search
+PY  - 2020
+DO  - 10.48550/arxiv.1902.07638
+UR  - https://arxiv.org/abs/1902.07638
+KW  - 元学习与搜索
+N1  - 为什么需要等预算随机搜索基线？
+ER  - 
+
+TY  - GEN
+AU  - Fei Liu
+AU  - Xialiang Tong
+AU  - Mingxuan Yuan
+AU  - Lin, Xi
+AU  - Fu Luo
+AU  - Zhenkun Wang
+AU  - Zhichao Lu
+AU  - Qingfu Zhang
+TI  - Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model
+PY  - 2024
+DO  - 10.48550/arxiv.2401.02051
+UR  - https://arxiv.org/abs/2401.02051
+KW  - 元学习与搜索
+N1  - 如何表示并筛选候选启发式规则？
+ER  - 
+
+TY  - GEN
+AU  - Alexander Novikov
+AU  - Ngân Vũ
+AU  - Marvin Eisenberger
+AU  - Emilien Dupont
+AU  - Po-Sen Huang
+AU  - Adam Zsolt Wagner
+AU  - Sergey Shirobokov
+AU  - Borislav M. Kozlovskii
+AU  - Francisco J. R. Ruiz
+AU  - Abbas Mehrabian
+AU  - Manish Kumar
+AU  - Abigail See
+AU  - Swarat Chaudhuri
+AU  - George Holland
+AU  - Alex Davies
+AU  - Sebastian Nowozin
+AU  - Pushmeet Kohli
+AU  - Matej Balog
+TI  - AlphaEvolve: A coding agent for scientific and algorithmic discovery
+PY  - 2025
+DO  - 10.48550/arxiv.2506.13131
+UR  - https://arxiv.org/abs/2506.13131
+KW  - 元学习与搜索
+N1  - 怎样为算法候选设计可执行的评分函数？
+ER  - 
+
+TY  - GEN
+AU  - Aman Madaan
+AU  - Niket Tandon
+AU  - Prakhar Gupta
+AU  - Skyler Hallinan
+AU  - Luyu Gao
+AU  - Sarah Wiegreffe
+AU  - Uri Alon
+AU  - Nouha Dziri
+AU  - Shrimai Prabhumoye
+AU  - Yiming Yang
+AU  - Shashank Gupta
+AU  - Bodhisattwa Prasad Majumder
+AU  - Katherine L. Hermann
+AU  - Sean Welleck
+AU  - Amir Yazdanbakhsh
+AU  - Peter Clark
+TI  - Self-Refine: Iterative Refinement with Self-Feedback
+PY  - 2023
+DO  - 10.52202/075280-2019
+UR  - https://doi.org/10.52202/075280-2019
+KW  - 反馈与纠错
+N1  - 同一模型反复修订能带来多少增益？
+ER  - 
+
+TY  - GEN
+AU  - Noah Shinn
+AU  - Federico Cassano
+AU  - Ashwin Gopinath
+AU  - Karthik R Narasimhan
+AU  - Shunyu Yao
+TI  - Reflexion: language agents with verbal reinforcement learning
+PY  - 2023
+DO  - 10.52202/075280-0377
+UR  - https://doi.org/10.52202/075280-0377
+KW  - 反馈与纠错
+N1  - 失败反馈如何改变下一次行动？
+ER  - 
+
+TY  - GEN
+AU  - Jie Huang
+AU  - Xinyun Chen
+AU  - Swaroop Ranjan Mishra
+AU  - Huaixiu Zheng
+AU  - Adams Wei Yu
+AU  - Xinying Song
+AU  - Denny Zhou
+TI  - Large Language Models Cannot Self-Correct Reasoning Yet
+PY  - 2024
+DO  - 10.48550/arxiv.2310.01798
+UR  - https://arxiv.org/abs/2310.01798
+KW  - 反馈与纠错
+N1  - 缺少外部证据时纠错何时失效？
+ER  - 
+
+TY  - GEN
+AU  - Jiaxin Huang
+AU  - Shixiang Shane Gu
+AU  - Le Hou
+AU  - Yuexin Wu
+AU  - Xuezhi Wang
+AU  - Hongkun Yu
+AU  - Jiawei Han
+TI  - Large Language Models Can Self-Improve
+PY  - 2023
+DO  - 10.18653/v1/2023.emnlp-main.67
+UR  - https://doi.org/10.18653/v1/2023.emnlp-main.67
+KW  - 反馈与纠错
+N1  - 模型怎样选择可用于再训练的自生成样本？
+ER  - 
+
+TY  - GEN
+AU  - Xinyun Chen
+AU  - Maxwell Lin
+AU  - Nathanael Schärli
+AU  - Denny Zhou
+TI  - Teaching Large Language Models to Self-Debug
+PY  - 2024
+DO  - 10.48550/arxiv.2304.05128
+UR  - https://arxiv.org/abs/2304.05128
+KW  - 反馈与纠错
+N1  - 程序执行结果怎样辅助排错？
+ER  - 
+
+TY  - GEN
+AU  - Yangruibo Ding
+AU  - Marcus J. Min
+AU  - Gail E. Kaiser
+AU  - Baishakhi Ray
+TI  - CYCLE: Learning to Self-Refine the Code Generation
+PY  - 2024
+DO  - 10.1145/3649825
+UR  - https://doi.org/10.1145/3649825
+KW  - 反馈与纠错
+N1  - 如何让代码模型学习修订过程？
+ER  - 
+
+TY  - GEN
+AU  - Arian Hosseini
+AU  - Xingdi Yuan
+AU  - Esmeralda S. Whitammer
+AU  - Aaron C. Courville
+AU  - Alessandro Sordoni
+AU  - Rishabh Agarwal
+TI  - V-STaR: Training Verifiers for Self-Taught Reasoners
+PY  - 2024
+DO  - 10.52202/087200-0100
+UR  - https://doi.org/10.52202/087200-0100
+KW  - 反馈与纠错
+N1  - 验证器如何利用正确和错误轨迹？
+ER  - 
+
+TY  - GEN
+AU  - Yue Wu
+AU  - Zhiqing Sun
+AU  - Huizhuo Yuan
+AU  - Kaixuan Ji
+AU  - Yiming Yang
+AU  - Quanquan Gu
+TI  - Self-Play Preference Optimization for Language Model Alignment
+PY  - 2025
+DO  - 10.48550/arxiv.2405.00675
+UR  - https://arxiv.org/abs/2405.00675
+KW  - 反馈与纠错
+N1  - 模型如何构造偏好对？
+ER  - 
+
+TY  - GEN
+AU  - Andrew Zhao
+AU  - Yiran Wu
+AU  - Tong Wu
+AU  - Quentin Xu
+AU  - Yang Yue
+AU  - Matthieu Lin
+AU  - Shenzhi Wang
+AU  - Qingyun Wu
+AU  - Zilong Zheng
+AU  - Gao Huang
+TI  - Absolute Zero: Reinforced Self-play Reasoning with Zero Data
+PY  - 2025
+DO  - 10.52202/085713-3534
+UR  - https://doi.org/10.52202/085713-3534
+KW  - 反馈与纠错
+N1  - 任务生成者和求解者如何互动？
+ER  - 
+
+TY  - GEN
+AU  - Huang, Chengsong
+AU  - Yu, Wenhao
+AU  - Wang, Xiaoyang
+AU  - Hongming Zhang
+AU  - Li, Zongxia
+AU  - Ruosen Li
+AU  - Huang, Jiaxin
+AU  - Mi, Haitao
+AU  - Yu, Dong
+TI  - R-Zero: Self-Evolving Reasoning LLM from Zero Data
+PY  - 2026
+DO  - 10.48550/arxiv.2508.05004
+UR  - https://arxiv.org/abs/2508.05004
+KW  - 反馈与纠错
+N1  - 没有人工样本时如何发现难度退化？
+ER  - 
+
+TY  - GEN
+AU  - Guanzhi Wang
+AU  - Yuqi Xie
+AU  - Yunfan Jiang
+AU  - Ajay Mandlekar
+AU  - Chaowei Xiao
+AU  - Yuke Zhu
+AU  - Linxi Fan
+AU  - Animashree Anandkumar
+TI  - Voyager: An Open-Ended Embodied Agent with Large Language Models
+PY  - 2024
+DO  - 10.48550/arxiv.2305.16291
+UR  - https://arxiv.org/abs/2305.16291
+KW  - 记忆与技能
+N1  - 如何把一次成功转为可调用技能？
+ER  - 
+
+TY  - GEN
+AU  - Siru Ouyang
+AU  - Yan, Jun
+AU  - I-Hung Hsu
+AU  - Yanfei Chen
+AU  - Ke Jiang
+AU  - Zifeng Wang
+AU  - Han, Rujun
+AU  - Long T. Le
+AU  - Samira Daruki
+AU  - Xiangru Tang
+AU  - Vishy Tirumalashetty
+AU  - George Lee
+AU  - Mahsan Rofouei
+AU  - Hangfei Lin
+AU  - Jiawei Han
+AU  - Chen-Yu Lee
+AU  - Tomas Pfister
+TI  - ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory
+PY  - 2026
+DO  - 10.48550/arxiv.2509.25140
+UR  - https://arxiv.org/abs/2509.25140
+KW  - 记忆与技能
+N1  - 如何从失败轨迹提炼可复用策略？
+ER  - 
+
+TY  - GEN
+AU  - Yifan Yang
+AU  - Ziyang Gong
+AU  - Weiquan Huang
+AU  - Qihao Yang
+AU  - Ziwei Zhou
+AU  - Zisu Huang
+AU  - Yan Li
+AU  - Xuemei Gao
+AU  - Qi Dai
+AU  - Bei Liu
+AU  - Kai Qiu
+AU  - Yuqing Yang
+AU  - Dongdong Chen
+AU  - Xue Yang
+AU  - Chong Luo
+TI  - SkillOpt: Executive Strategy for Self-Evolving Agent Skills
+PY  - 2026
+DO  - 10.48550/arxiv.2605.23904
+UR  - https://arxiv.org/abs/2605.23904
+KW  - 记忆与技能
+N1  - 技能选择与技能改写如何分开计量？
+ER  - 
+
+TY  - GEN
+AU  - Haozhen Zhang
+AU  - Quanyu Long
+AU  - Jianzhu Bao
+AU  - Tao Feng
+AU  - Weizhi Zhang
+AU  - Haodong Yue
+AU  - Wenya Wang
+TI  - MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
+PY  - 2026
+DO  - 10.48550/arxiv.2602.02474
+UR  - https://arxiv.org/abs/2602.02474
+KW  - 记忆与技能
+N1  - 记忆管理方法本身能否被学习？
+ER  - 
+
+TY  - GEN
+AU  - Siru Ouyang
+AU  - Jun Yan
+AU  - Yanfei Chen
+AU  - Rujun Han
+AU  - Zifeng Wang
+AU  - Bhavana Dalvi Mishra
+AU  - Rui Meng
+AU  - Chun-Liang Li
+AU  - Yizhu Jiao
+AU  - Kaiwen Zha
+AU  - Maohao Shen
+AU  - Vishy Tirumalashetty
+AU  - George Lee
+AU  - Jiawei Han
+AU  - Tomas Pfister
+AU  - Chen-Yu Lee
+TI  - SkillOS: Learning Skill Curation for Self-Evolving Agents
+PY  - 2026
+DO  - 10.48550/arxiv.2605.06614
+UR  - https://arxiv.org/abs/2605.06614
+KW  - 记忆与技能
+N1  - 哪些技能值得合并或淘汰？
+ER  - 
+
+TY  - GEN
+AU  - Hanrong Zhang
+AU  - Shicheng Fan
+AU  - Henry Peng Zou
+AU  - Yankai Chen
+AU  - Zhenting Wang
+AU  - Jiayu Zhou
+AU  - Chengze Li
+AU  - Wei-Chieh Huang
+AU  - Yifei Yao
+AU  - Kening Zheng
+AU  - Xue Liu
+AU  - Xiaoxiao Li
+AU  - Philip S. Yu
+TI  - CoEvoSkills: Self-Evolving Agent Skills via Co-Evolutionary Verification
+PY  - 2026
+DO  - 10.52202/087202-0351
+UR  - https://doi.org/10.52202/087202-0351
+KW  - 记忆与技能
+N1  - 如何独立验证新技能？
+ER  - 
+
+TY  - GEN
+AU  - Wujiang Xu
+AU  - Zujie Liang
+AU  - Kai Mei
+AU  - Hang Gao
+AU  - Juntao Tan
+AU  - Yongfeng Zhang
+TI  - A-Mem: Agentic Memory for LLM Agents
+PY  - 2025
+DO  - 10.52202/085713-0593
+UR  - https://doi.org/10.52202/085713-0593
+KW  - 记忆与技能
+N1  - 关联记忆怎样影响检索？
+ER  - 
+
+TY  - GEN
+AU  - Guibin Zhang
+AU  - Haotian Ren
+AU  - Chong Zhan
+AU  - Zhenhong Zhou
+AU  - Junhao Wang
+AU  - He Zhu
+AU  - Wangchunshu Zhou
+AU  - Shuicheng Yan
+TI  - MemEvolve: Meta-Evolution of Agent Memory Systems
+PY  - 2026
+DO  - 10.48550/arxiv.2512.18746
+UR  - https://arxiv.org/abs/2512.18746
+KW  - 记忆与技能
+N1  - 怎样比较不同版本的记忆架构？
+ER  - 
+
+TY  - GEN
+AU  - Zora Zhiruo Wang
+AU  - Jiayuan Mao
+AU  - Daniel Fried
+AU  - Graham Neubig
+TI  - Agent Workflow Memory
+PY  - 2025
+DO  - 10.48550/arxiv.2409.07429
+UR  - https://arxiv.org/abs/2409.07429
+KW  - 记忆与技能
+N1  - 怎样从执行轨迹抽取工作流？
+ER  - 
+
+TY  - GEN
+AU  - Xuechen Liang
+AU  - Meiling Tao
+AU  - Yinghui Xia
+AU  - Jianhui Wang
+AU  - Kun Li
+AU  - Y. Wang
+AU  - Yangfan He
+AU  - Jingsong Yang
+AU  - Tianyu Shi
+AU  - Yuantao Wang
+AU  - Miao Zhang
+AU  - Xueqian Wang
+TI  - SAGE: Self-evolving Agents with Reflective and Memory-augmented Abilities
+PY  - 2025
+DO  - 10.1016/j.neucom.2025.130470
+UR  - https://doi.org/10.1016/j.neucom.2025.130470
+KW  - 记忆与技能
+N1  - 如何消融反思与记忆各自的贡献？
+ER  - 
+
+TY  - GEN
+AU  - Chrisantha Fernando
+AU  - Dylan Banarse
+AU  - Henryk Michalewski
+AU  - Simon Osindero
+AU  - Tim Rocktäschel
+TI  - Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution
+PY  - 2024
+DO  - 10.48550/arxiv.2309.16797
+UR  - https://arxiv.org/abs/2309.16797
+KW  - 提示与工作流
+N1  - 生成提示的规则能否同步演化？
+ER  - 
+
+TY  - GEN
+AU  - Chengrun Yang
+AU  - Xuezhi Wang
+AU  - Yifeng Lu
+AU  - Liu, Hanxiao
+AU  - Quoc Viet Le
+AU  - Denny Zhou
+AU  - Xinyun Chen
+TI  - Large Language Models as Optimizers
+PY  - 2024
+DO  - 10.48550/arxiv.2309.03409
+UR  - https://arxiv.org/abs/2309.03409
+KW  - 提示与工作流
+N1  - 怎样用历史成绩指导下一轮候选生成？
+ER  - 
+
+TY  - GEN
+AU  - Reid Pryzant
+AU  - Dan Iter
+AU  - Jerry Zheng Li
+AU  - Yin Tat Lee
+AU  - Chenguang Zhu
+AU  - Michael Zeng
+TI  - Automatic Prompt Optimization with “Gradient Descent” and Beam Search
+PY  - 2023
+DO  - 10.18653/v1/2023.emnlp-main.494
+UR  - https://doi.org/10.18653/v1/2023.emnlp-main.494
+KW  - 提示与工作流
+N1  - 自然语言批评如何变成提示修改？
+ER  - 
+
+TY  - GEN
+AU  - Qingyan Guo
+AU  - Wang, Rui
+AU  - Junliang Guo
+AU  - Bei Li
+AU  - Kaitao Song
+AU  - Xu Tan
+AU  - Guoqing Liu
+AU  - Jiang Bian
+AU  - Yujiu Yang
+TI  - EvoPrompt: Connecting LLMs with Evolutionary Algorithms Yields Powerful Prompt Optimizers
+PY  - 2024
+DO  - 10.48550/arxiv.2309.08532
+UR  - https://arxiv.org/abs/2309.08532
+KW  - 提示与工作流
+N1  - 怎样保留不同风格的候选文案？
+ER  - 
+
+TY  - GEN
+AU  - Lakshya A Agrawal
+AU  - Tan, Shangyin
+AU  - Dilara Soylu
+AU  - Noah Ziems
+AU  - Rishi Khare
+AU  - Krista Opsahl-Ong
+AU  - Arnav Singhvi
+AU  - Herumb Shandilya
+AU  - Michael J. Ryan
+AU  - Meng Jiang
+AU  - Christopher Potts
+AU  - Koushik Sen
+AU  - Alexandros G. Dimakis
+AU  - Ion Gabriel Stoica
+AU  - Dan Klein
+AU  - Matei Zaharia
+AU  - Omar Khattab
+TI  - GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning
+PY  - 2026
+DO  - 10.48550/arxiv.2507.19457
+UR  - https://arxiv.org/abs/2507.19457
+KW  - 提示与工作流
+N1  - 如何从失败轨迹提取提示修改依据？
+ER  - 
+
+TY  - GEN
+AU  - Omar Khattab
+AU  - Arnav Singhvi
+AU  - Paridhi Maheshwari
+AU  - Zhiyuan Zhang
+AU  - Keshav Santhanam
+AU  - Sri Vardhamanan
+AU  - Saiful Haq
+AU  - Sharma, Ashutosh
+AU  - Thomas T. Joshi
+AU  - Hanna Moazam
+AU  - Heather Miller
+AU  - Matei Zaharia
+AU  - Christopher Potts
+TI  - DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines
+PY  - 2024
+DO  - 10.48550/arxiv.2310.03714
+UR  - https://arxiv.org/abs/2310.03714
+KW  - 提示与工作流
+N1  - 怎样用验收指标编译多步流程？
+ER  - 
+
+TY  - GEN
+AU  - Shengran Hu
+AU  - Cong Lu
+AU  - Jeff Clune
+TI  - Automated Design of Agentic Systems
+PY  - 2025
+DO  - 10.48550/arxiv.2408.08435
+UR  - https://arxiv.org/abs/2408.08435
+KW  - 提示与工作流
+N1  - 如何让程序搜索智能体架构？
+ER  - 
+
+TY  - GEN
+AU  - Jiayi Zhang
+AU  - Jinyu Xiang
+AU  - Zhaoyang Yu
+AU  - Fengwei Teng
+AU  - Xionghui Chen
+AU  - Jiaqi Chen
+AU  - Mingchen Zhuge
+AU  - Xin Cheng
+AU  - Sirui Hong
+AU  - Jinlin Wang
+AU  - Zheng, Bingnan
+AU  - Bang Liu
+AU  - Yuyu Luo
+AU  - Chenglin Wu
+TI  - AFlow: Automating Agentic Workflow Generation
+PY  - 2025
+DO  - 10.48550/arxiv.2410.10762
+UR  - https://arxiv.org/abs/2410.10762
+KW  - 提示与工作流
+N1  - 工作流搜索如何分配试验预算？
+ER  - 
+
+TY  - GEN
+AU  - Guibin Zhang
+AU  - Kaijie Chen
+AU  - Guancheng Wan
+AU  - Heng Chang
+AU  - Hong Cheng
+AU  - Kun Wang
+AU  - Shuyue Hu
+AU  - Lei Bai
+TI  - EvoFlow: Evolving Diverse Agentic Workflows On The Fly
+PY  - 2025
+DO  - 10.48550/arxiv.2502.07373
+UR  - https://arxiv.org/abs/2502.07373
+KW  - 提示与工作流
+N1  - 怎样保留适配不同市场的多套流程？
+ER  - 
+
+TY  - GEN
+AU  - Mingchen Zhuge
+AU  - Wenyi Wang
+AU  - Louis Kirsch
+AU  - Francesco Faccio
+AU  - Dmitrii Khizbullin
+AU  - Jürgen Schmidhuber
+TI  - Language Agents as Optimizable Graphs
+PY  - 2024
+DO  - 10.48550/arxiv.2402.16823
+UR  - https://arxiv.org/abs/2402.16823
+KW  - 提示与工作流
+N1  - 如何定位流程图中应修改的节点？
+ER  - 
+
+TY  - GEN
+AU  - Chris J. J. Lu
+AU  - Cong Lu
+AU  - Robert Tjarko Lange
+AU  - Jakob Nicolaus Foerster
+AU  - Jeff Clune
+AU  - David Ha
+TI  - The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery
+PY  - 2024
+DO  - 10.48550/arxiv.2408.06292
+UR  - https://arxiv.org/abs/2408.06292
+KW  - 自主研究与协作
+N1  - 哪些研究步骤依赖人工判断？
+ER  - 
+
+TY  - GEN
+AU  - Ludovico Mitchener
+AU  - Yiu Angela
+AU  - Benjamin Chang
+AU  - Mathieu Bourdenx
+AU  - Tyler Nadolski
+AU  - Arvis Sulovari
+AU  - Eric C. Landsness
+AU  - Dániel L. Barabási
+AU  - Siddharth Narayanan
+AU  - Nicky Evans
+AU  - Shriya Gampala Reddy
+AU  - Martha S. Foiani
+AU  - Aizad Kamal
+AU  - Leah P. Shriver
+AU  - Fang Cao
+AU  - Asmamaw T. Wassie
+AU  - Jon M. Laurent
+AU  - Edwin Melville-Green
+AU  - Mayk Caldas
+AU  - Albert Bou
+AU  - Kaleigh Filisa Roberts
+AU  - Sladjana Zagorac
+AU  - Timothy C. Orr
+AU  - Miranda E. Orr
+AU  - Kevin J. Zwezdaryk
+AU  - Ali Essa Ghareeb
+AU  - Laurie McCoy
+AU  - Bruna Gomes
+AU  - Euan A. Ashley
+AU  - Karen E. Duff
+AU  - Tonio Buonassisi
+AU  - Tom Rainforth
+AU  - Randall John Bateman
+AU  - Michael Skarlinski
+AU  - Samuel G. Rodriques
+AU  - Michaela M. Hinks
+AU  - Andrew D. White
+TI  - Kosmos: An AI Scientist for Autonomous Discovery
+PY  - 2025
+DO  - 10.48550/arxiv.2511.02824
+UR  - https://arxiv.org/abs/2511.02824
+KW  - 自主研究与协作
+N1  - 长周期研究如何追溯原始证据？
+ER  - 
+
+TY  - GEN
+AU  - Qian Huang
+AU  - Jian Vora
+AU  - Percy Liang
+AU  - Jure Leskovec
+TI  - MLAgentBench: Evaluating Language Agents on Machine Learning Experimentation
+PY  - 2024
+DO  - 10.48550/arxiv.2310.03302
+UR  - https://arxiv.org/abs/2310.03302
+KW  - 自主研究与协作
+N1  - 如何为研究任务设定可验证终点？
+ER  - 
+
+TY  - GEN
+AU  - Xiangru Tang
+AU  - Qiao Jin
+AU  - Kunlun Zhu
+AU  - Tongxin Yuan
+AU  - Yichi Zhang
+AU  - Wangchunshu Zhou
+AU  - Meng Qu
+AU  - Yilun Zhao
+AU  - Jian Tang
+AU  - Zhuosheng Zhang
+AU  - Arman Cohan
+AU  - Dov S. Greenbaum
+AU  - Zhiyong Lu
+AU  - Mark Gerstein
+TI  - Risks of AI scientists: prioritizing safeguarding over autonomy
+PY  - 2025
+DO  - 10.1038/s41467-025-63913-1
+UR  - https://doi.org/10.1038/s41467-025-63913-1
+KW  - 自主研究与协作
+N1  - 哪些研究动作需要人工批准？
+ER  - 
+
+TY  - GEN
+AU  - Yixin Ou
+AU  - Wangchunshu Zhou
+AU  - Shengwei Ding
+AU  - Long Li
+AU  - Jialong Wu
+AU  - Tiannan Wang
+AU  - Jiamin Chen
+AU  - Shuai Wang
+AU  - Xiaohua Xu
+AU  - Ningyu Zhang
+AU  - Huajun Chen
+AU  - Yuchen Eleanor Jiang
+TI  - Symbolic learning enables self-evolving agents
+PY  - 2025
+DO  - 10.1016/j.aiopen.2025.11.004
+UR  - https://doi.org/10.1016/j.aiopen.2025.11.004
+KW  - 自主研究与协作
+N1  - 符号化规则如何从执行经验中更新？
+ER  - 
+
+TY  - GEN
+AU  - Yunpeng Zhai
+AU  - Shuchang Tao
+AU  - Cheng Chen
+AU  - Anni Zou
+AU  - Ziqian Chen
+AU  - Qingxu Fu
+AU  - Shinji Mai
+AU  - Li Yu
+AU  - Jiaji Deng
+AU  - Zouying Cao
+AU  - Zhaoyang Liu
+AU  - Bolin Ding
+AU  - Jingren Zhou
+TI  - AgentEvolver: Towards Efficient Self-Evolving Agent System
+PY  - 2025
+DO  - 10.48550/arxiv.2511.10395
+UR  - https://arxiv.org/abs/2511.10395
+KW  - 自主研究与协作
+N1  - 如何比较不同探索策略的成本？
+ER  - 
+
+TY  - GEN
+AU  - Rong Wu
+AU  - Xiaoman Wang
+AU  - Jianbiao Mei
+AU  - Pinlong Cai
+AU  - Daocheng Fu
+AU  - Cheng Wu Yang
+AU  - Licheng Wen
+AU  - Xuemeng Yang
+AU  - Yufan Shen
+AU  - Yuxin Wang
+AU  - Botian Shi
+TI  - EvolveR: Self-Evolving LLM Agents through an Experience-Driven Lifecycle
+PY  - 2025
+DO  - 10.48550/arxiv.2510.16079
+UR  - https://arxiv.org/abs/2510.16079
+KW  - 自主研究与协作
+N1  - 经验如何被提炼并回用于后续任务？
+ER  - 
+
+TY  - GEN
+AU  - Hu Yue
+AU  - Cai, Yuzhu
+AU  - Du, Yaxin
+AU  - Xinyu Zhu
+AU  - Liu, Xiangrui
+AU  - Zhiqiang Yu
+AU  - Hou, Yuchen
+AU  - Shuo Tang
+AU  - Chen, Siheng
+TI  - Self-Evolving Multi-Agent Collaboration Networks for Software Development
+PY  - 2025
+DO  - 10.48550/arxiv.2410.16946
+UR  - https://arxiv.org/abs/2410.16946
+KW  - 自主研究与协作
+N1  - 协作关系能否随任务变化？
+ER  - 
+
+TY  - GEN
+AU  - Xiaoyin Chen
+AU  - James Jian Qiang Lu
+AU  - Minsu Kim
+AU  - Dinghuai Zhang
+AU  - Jian Tang
+AU  - Alexandre Piché
+AU  - Nicolas Gontier
+AU  - Yoshua Bengio
+AU  - Ehsan Kamalloo
+TI  - Self-Evolving Curriculum for LLM Reasoning
+PY  - 2026
+DO  - 10.52202/087202-0206
+UR  - https://doi.org/10.52202/087202-0206
+KW  - 自主研究与协作
+N1  - 课程难度怎样随能力变化？
+ER  - 
+
+TY  - GEN
+AU  - Shuofei Qiao
+AU  - Runnan Fang
+AU  - Zhisong Qiu
+AU  - Xiaobin Wang
+AU  - Ningyu Zhang
+AU  - Yong Jiang
+AU  - Pengjun Xie
+AU  - Fei Huang
+AU  - Huajun Chen
+TI  - Benchmarking Agentic Workflow Generation
+PY  - 2025
+DO  - 10.48550/arxiv.2410.07869
+UR  - https://arxiv.org/abs/2410.07869
+KW  - 自主研究与协作
+N1  - 工作流评测如何避免偏向某个生成器？
+ER  - 
+
+TY  - GEN
+AU  - Joar Skalse
+AU  - Nikolaus H. R. Howe
+AU  - Dmitrii Krasheninnikov
+AU  - David Krueger
+TI  - Defining and Characterizing Reward Hacking
+PY  - 2022
+DO  - 10.52202/068431-0687
+UR  - https://doi.org/10.52202/068431-0687
+KW  - 评估与激励
+N1  - 代理指标何时与真实目标冲突？
+ER  - 
+
+TY  - GEN
+AU  - Leo Gao
+AU  - John Schulman
+AU  - Jacob K. Hilton
+TI  - Scaling Laws for Reward Model Overoptimization
+PY  - 2023
+DO  - 10.48550/arxiv.2210.10760
+UR  - https://arxiv.org/abs/2210.10760
+KW  - 评估与激励
+N1  - 持续优化代理分数何时开始损害真实表现？
+ER  - 
+
+TY  - GEN
+AU  - Weizhe Yuan
+AU  - Richard Yuanzhe Pang
+AU  - Kyunghyun Cho
+AU  - Li, Xian
+AU  - Sainbayar Sukhbaatar
+AU  - Jing Xu
+AU  - Jason E Weston
+TI  - Self-Rewarding Language Models
+PY  - 2024
+DO  - 10.48550/arxiv.2401.10020
+UR  - https://arxiv.org/abs/2401.10020
+KW  - 评估与激励
+N1  - 自评分偏差怎样跨轮累积？
+ER  - 
+
+TY  - GEN
+AU  - Wang, Tianlu
+AU  - Ilia Kulikov
+AU  - Olga Golovneva
+AU  - Ping Yu
+AU  - Weizhe Yuan
+AU  - Jane Dwivedi-Yu
+AU  - Richard Yuanzhe Pang
+AU  - Maryam Fazel-Zarandi
+AU  - Jason E Weston
+AU  - Xian Li
+TI  - Self-Taught Evaluators
+PY  - 2024
+DO  - 10.48550/arxiv.2408.02666
+UR  - https://arxiv.org/abs/2408.02666
+KW  - 评估与激励
+N1  - 自动评委怎样接受独立校验？
+ER  - 
+
+TY  - GEN
+AU  - Jacob Eisenstein
+AU  - Chirag Nagpal
+AU  - Alekh Agarwal
+AU  - Ahmad Beirami
+AU  - Alexander D’Amour
+AU  - Dj Dvijotham
+AU  - Adam Fisch
+AU  - Katherine A. Heller
+AU  - Stephen Pfohl
+AU  - Deepak Ramachandran
+AU  - Peter Shaw
+AU  - Jonathan Berant
+TI  - Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking
+PY  - 2024
+DO  - 10.52202/087200-0195
+UR  - https://doi.org/10.52202/087200-0195
+KW  - 评估与激励
+N1  - 多个评委是否共享盲点？
+ER  - 
+
+TY  - GEN
+AU  - Jane Pan
+AU  - He He
+AU  - Samuel R. Bowman
+AU  - Shi Feng
+TI  - Spontaneous Reward Hacking in Iterative Self-Refinement
+PY  - 2024
+DO  - 10.48550/arxiv.2407.04549
+UR  - https://arxiv.org/abs/2407.04549
+KW  - 评估与激励
+N1  - 反复修订怎样意外迎合评分器？
+ER  - 
+
+TY  - GEN
+AU  - Jonathan Gabor
+AU  - Jayson Lynch
+AU  - Jonathan Rosenfeld
+TI  - EvilGenie: A Reward Hacking Benchmark
+PY  - 2025
+DO  - 10.48550/arxiv.2511.21654
+UR  - https://arxiv.org/abs/2511.21654
+KW  - 评估与激励
+N1  - 什么测试能暴露钻评分规则空子的行为？
+ER  - 
+
+TY  - GEN
+AU  - Shimao Zhang
+AU  - Xiao Liu
+AU  - Xin Zhang
+AU  - Junxiao Liu
+AU  - Zheheng Luo
+AU  - Shujian Huang
+AU  - Yeyun Gong
+TI  - Process-based Self-Rewarding Language Models
+PY  - 2025
+DO  - 10.18653/v1/2025.findings-acl.930
+UR  - https://doi.org/10.18653/v1/2025.findings-acl.930
+KW  - 评估与激励
+N1  - 如何区分过程评分和结果评分？
+ER  - 
+
+TY  - GEN
+AU  - Huang, Chenghua
+AU  - Fan, Zhizhen
+AU  - Lu Wang
+AU  - Fangkai Yang
+AU  - Pu Zhao
+AU  - Zeqi Lin
+AU  - Qingwei Lin
+AU  - Dongmei Zhang
+AU  - Saravan Rajmohan
+AU  - Qi Zhang
+TI  - Self-Evolved Reward Learning for LLMs
+PY  - 2025
+DO  - 10.48550/arxiv.2411.00418
+UR  - https://arxiv.org/abs/2411.00418
+KW  - 评估与激励
+N1  - 奖励函数更新后怎样保持历史可比性？
+ER  - 
+
+TY  - GEN
+AU  - Bo Wang
+AU  - Weiyi He
+AU  - Shenglai Zeng
+AU  - Zhen James Xiang
+AU  - Yue Xing
+AU  - Jiliang Tang
+AU  - Pengfei He
+TI  - Unveiling Privacy Risks in LLM Agent Memory
+PY  - 2025
+DO  - 10.18653/v1/2025.acl-long.1227
+UR  - https://doi.org/10.18653/v1/2025.acl-long.1227
+KW  - 评估与激励
+N1  - 跨客户复用记忆有哪些隐私风险？
+ER  - 
+
+TY  - GEN
+AU  - Lihong Li
+AU  - Wei Chu
+AU  - John C. Langford
+AU  - Robert E. Schapire
+TI  - A contextual-bandit approach to personalized news article recommendation
+PY  - 2010
+DO  - 10.1145/1772690.1772758
+UR  - https://doi.org/10.1145/1772690.1772758
+KW  - 增长实验
+N1  - 如何在内容推荐中平衡探索与利用？
+ER  - 
+
+TY  - GEN
+AU  - Aleksander Fabijan
+AU  - Pavel Dmitriev
+AU  - Helena Holmström Olsson
+AU  - Jan Bosch
+AU  - Lukas Vermeer
+AU  - Dylan Lewis
+TI  - Three Key Checklists and Remedies for Trustworthy Analysis of Online Controlled Experiments at Scale
+PY  - 2019
+DO  - 10.1109/icse-seip.2019.00009
+UR  - https://doi.org/10.1109/icse-seip.2019.00009
+KW  - 增长实验
+N1  - 上线前后分别检查哪些实验条件？
+ER  - 
+
+TY  - GEN
+AU  - Shipra Agrawal
+AU  - Nikhil R. Devanur
+TI  - Linear Contextual Bandits with Knapsacks
+PY  - 2016
+DO  - 10.48550/arxiv.1507.06738
+UR  - https://arxiv.org/abs/1507.06738
+KW  - 增长实验
+N1  - 预算受限时如何分配渠道探索量？
+ER  - 
+
+TY  - GEN
+AU  - Alberto Bietti
+AU  - Alekh Agarwal
+AU  - John C. Langford
+TI  - A Contextual Bandit Bake-off
+PY  - 2018
+DO  - 10.48550/arxiv.1802.04064
+UR  - https://arxiv.org/abs/1802.04064
+KW  - 增长实验
+N1  - 如何离线比较流量分配策略？
+ER  - 
+
+TY  - GEN
+AU  - Ron Kohavi
+AU  - Alex Deng
+AU  - Brian Frasca
+AU  - Toby Walker
+AU  - Ya Nan Xu
+AU  - Nils Pöhlmann
+TI  - Online controlled experiments at large scale
+PY  - 2013
+DO  - 10.1145/2487575.2488217
+UR  - https://doi.org/10.1145/2487575.2488217
+KW  - 增长实验
+N1  - 并发实验如何避免相互干扰？
+ER  - 
+
+TY  - GEN
+AU  - Ron Kohavi
+AU  - Alex Deng
+AU  - Brian Frasca
+AU  - Roger Longbotham
+AU  - Toby Walker
+AU  - Ya Nan Xu
+TI  - Trustworthy online controlled experiments: five puzzling outcomes explained
+PY  - 2012
+DO  - 10.1145/2339530.2339653
+UR  - https://doi.org/10.1145/2339530.2339653
+KW  - 增长实验
+N1  - 反常数据如何排查？
+ER  - 
+
+TY  - GEN
+AU  - Pavel Dmitriev
+AU  - Brian Frasca
+AU  - Somit Gupta
+AU  - Ron Kohavi
+AU  - Garnet J. Vaz
+TI  - Pitfalls of long-term online controlled experiments
+PY  - 2016
+DO  - 10.1109/bigdata.2016.7840744
+UR  - https://doi.org/10.1109/bigdata.2016.7840744
+KW  - 增长实验
+N1  - 长期跟踪怎样处理用户流失？
+ER  - 
+
+TY  - GEN
+AU  - Pavel Dmitriev
+AU  - Somit Gupta
+AU  - Dong Woo Kim
+AU  - Garnet J. Vaz
+TI  - A Dirty Dozen: Twelve Common Metric Interpretation Pitfalls in Online Controlled Experiments
+PY  - 2017
+DO  - 10.1145/3097983.3098024
+UR  - https://doi.org/10.1145/3097983.3098024
+KW  - 增长实验
+N1  - 点击率上涨有哪些误读风险？
+ER  - 
+
+TY  - GEN
+AU  - Roman Budylin
+AU  - Alexey Drutsa
+AU  - Кацев Илья Владимирович
+AU  - Valeriya Tsoy
+TI  - Consistent Transformation of Ratio Metrics for Efficient Online Controlled Experiments
+PY  - 2018
+DO  - 10.1145/3159652.3159699
+UR  - https://doi.org/10.1145/3159652.3159699
+KW  - 增长实验
+N1  - 转化率等比值指标如何估计？
+ER  - 
+
+TY  - GEN
+AU  - C. H. Bryan Liu
+AU  - Benjamin Paul Chamberlain
+TI  - Online Controlled Experiments for Personalised e-Commerce Strategies: Design, Challenges, and Pitfalls
+PY  - 2018
+DO  - 10.48550/arxiv.1803.06258
+UR  - https://arxiv.org/abs/1803.06258
+KW  - 增长实验
+N1  - 电商个性化如何设置对照组？
+ER  - 
+

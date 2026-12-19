@@ -1,0 +1,27 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>RSI Club · 递归自我改进研究社区</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#08141b;color:#edf6f7;font:16px/1.8 system-ui,sans-serif;max-width:1280px;padding:0 5%}header,nav,section,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:22px}header{height:84px;border-bottom:1px solid #29414b}strong{font:bold 23px Arial}i,b,a:hover{color:#68ebca}a{color:inherit;text-decoration:none}nav,footer{font-size:14px}section{position:relative;min-height:475px}canvas{width:48%;position:absolute;right:0;z-index:-1}small,b{font:14px monospace;letter-spacing:1px}h1{font-size:clamp(36px,5vw,68px);line-height:1.22;margin:22px 0;letter-spacing:-2px}p,small,footer{color:#9cb2bc}p{max-width:560px}button,input,select,.btn{background:#11252e;color:inherit;border:1px solid #30464f;border-radius:7px;padding:12px 17px;font:15px system-ui;cursor:pointer}.btn{display:inline-block;margin:15px 10px 0 0}.mint,button:hover{background:#68ebca;color:#09212b}article,footer{border-top:1px solid #29414b;padding:24px 0}h2{font-size:29px;margin:8px 0}summary{cursor:pointer;font-size:21px}details p{max-width:780px}.row{flex-wrap:wrap;gap:10px;margin:20px 0}input{flex:1;min-width:150px}h3{margin:5px 0;font-size:19px}article p{margin:5px 0}#more{margin-bottom:35px}html{scroll-behavior:smooth}
+@media(max-width:780px){section{padding:42px 0;display:block}canvas{position:relative;width:100%;display:block;margin:-10px auto -40px}nav{gap:12px}nav a:first-child{display:none}strong{font-size:18px}footer{flex-wrap:wrap}input{flex-basis:100%}}
+</style>
+<header><strong><i>◎</i> RSI Club</strong><nav><a href="#lab">研究手记</a><a href="#library">文献库</a><a href="https://github.com/MARKmj/rsiclub/discussions">社区讨论 ↗</a></nav></header>
+<section><div><b>RECURSIVE SELF-IMPROVEMENT</b><h1>AI 如何学会<br>改进自己？</h1><p>递归自我改进研究社区 · 共读论文，复现实验，<br>探索 AI 在跨境增长中如何改进学习方法。</p><a class="btn mint" href="#library">探索 100 篇文献 ↓</a><a class=btn href="https://github.com/MARKmj/rsiclub/discussions/new/choose">发起讨论 ↗</a></div><canvas width=1100 height=950></canvas></section>
+<article id=lab><b>01 / FIELD NOTES</b><h2>研究手记</h2>
+<details open><summary>实验设计 001 · 怎样区分文案进步与学习能力进步？</summary>
+<p>一条广告的点击率上升，可能只是选中了更热门的商品。要检验改进能力，可以让两组智能体先在同一个市场练习，再进入从未见过的市场。</p><p>两组都能修改文案。A 组沿用固定复盘表，B 组还可以改写下一轮的复盘问题。固定模型、商品、预算和评审标准，给两组相同的初始素材。进入新市场时只带走复盘方法，不带走胜出的文案。</p><p>预先定义合格线索和目标成本，比较达到目标需要几轮实验，并计入未达标的任务。若优势只留在旧市场，就还缺少学习方法可迁移的证据。当前为实验方案，尚无实测结果。</p><a href="https://github.com/MARKmj/rsiclub/discussions"><b>参与实验设计讨论 ↗</b></a></details></article>
+<article id=library><b>02 / READING ROOM</b><h2>研究文献库</h2>
+<small>OpenAlex · 2026.12.20 快照 · 10 个专题各选 10 篇，包含预印本。按主题权重与引用量综合排序，精读问题由编辑拟定。</small>
+<div class=row><input id=q placeholder="搜索标题、作者、精读问题"><select id=g><option value="">全部专题</option></select><select id=o><option>综合排序</option><option>被引最多</option><option>最新发表</option></select></div>
+<div class=row><b id=count></b><nav><a href="RSI100.csv">下载 CSV ↓</a><a href="RSI100.ris">导入 Zotero ↓</a></nav></div></article>
+<div id=list></div><button id=more>加载更多 ↓</button><footer>RSI Club · 开放研究社区<a href="https://github.com/MARKmj/rsiclub">GitHub · 贡献研究 ↗</a></footer>
+<script>
+const c=document.querySelector('canvas').getContext('2d');c.translate(550,475);c.rotate(-.45)
+for(let j=0;j<160;j++){let t=j*Math.PI/80;c.beginPath();c.ellipse(290*Math.cos(t),182*Math.sin(t),192,86,t*1.5,0,7);c.strokeStyle='hsla('+(181+32*Math.sin(t))+',88%,68%,.61)';c.lineWidth=1.6;c.stroke()}
+let n=10;fetch('papers.json').then(r=>r.json()).then(data=>{
+for(let v of new Set(data.map(x=>x[4])))g.add(new Option(v,v))
+function show(){let a=data.filter(x=>(!g.value||x[4]==g.value)&&x.join(' ').toLowerCase().includes(q.value.toLowerCase().trim()))
+if(o.selectedIndex)a.sort((x,y)=>y[o.selectedIndex+1]-x[o.selectedIndex+1])
+count.textContent=a.length+' 篇';list.replaceChildren();more.hidden=n>=a.length
+for(let x of a.slice(0,n)){let e=document.createElement('article');function add(tag,t){let h=document.createElement(tag);h.textContent=t;e.append(h);return h}
+add('b',x[4]+' · '+x[3]);let h=add('h3',''),l=document.createElement('a');l.href=x[9];l.textContent=x[6]+' ↗';h.append(l);add('small',x[7].split('、')[0]+(x[7].includes('、')?' 等':'')+' · 被引 '+x[2]);add('p',x[8]);list.append(e)}}
+document.oninput=()=>{n=10;show()};more.onclick=()=>{n+=10;show()};show()})
+</script></html>
