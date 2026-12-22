@@ -13,5 +13,20 @@
       "custom_domain": true
     }
   ],
-  "main": "worker.js"
+  "main": "worker.js",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "rsiclub-events",
+      "database_id": "YOUR_D1_ID"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "triggers": {
+    "crons": [
+      "11 2 * * *"
+    ]
+  }
 }

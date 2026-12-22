@@ -63,9 +63,9 @@ page('/','AI 递归自我改进研究社区','阅读 AI RSI 研究手记、复�
 <script>const tabs=document.querySelectorAll('.tabs button');tabs.forEach((t,i)=>t.onclick=()=>{{tabs.forEach(x=>x.setAttribute('aria-pressed',x===t));[...document.querySelector('#entries').children].forEach(x=>x.hidden=i>0&&x.querySelector('.tag').textContent!==t.textContent)}})</script>""",kind='WebSite')
 page('/posts','内容中心','从概念入门到论文共读、实验方案，了解 RSI 研究。',f'<div class="grid"><section><h1>内容中心</h1>{feed}</section>{side}</div>')
 page('/research','研究方向与实验','递归机制、独立评估与跨市场迁移的研究问题和验证方案。','<section><h1>研究方向与实验</h1>'+''.join(f'<h2 id="{i}">{t}</h2><p>{d}</p>{card(posts[j])}' for i,t,d,j in [('mechanism','01 · 递归机制','研究优化器能否修改自身，以及如何保存可复现的版本历史。',1),('evaluation','02 · 能力评估','区分产物改善与方法改善，检查预算、独立评估和未见任务。',0),('growth','03 · 跨境增长','设计阶段 · 向社区征集对照组设计及失败判据。',2)])+'</section>')
-page('/team','团队介绍与编辑原则','了解 RSI Club 的维护者、研究范围与投稿审校原则。',f'''<article><h1>关于 RSI Club</h1><p>我们围绕一个问题开展开放研究，AI 能否持续提升自己改进方法的能力？社区连接理论阅读、工程复现与跨境业务实验。</p><h2>项目维护</h2><p><a href="{git}">MARKmj ↗</a> · GitHub 仓库维护账号，负责网站版本与研究资料发布。内容以 RSI Club 名义整理，使用 AI 辅助检索和撰写。</p><h2 id="privacy">访问统计</h2><p>本站使用第三方服务 harness.zhigouread.com 统计页面路径、推广参数、来源、停留时间、滚动深度及部分入口点击。服务端长期保留采集日志。请勿在链接中放入个人信息。浏览器启用 Do Not Track 时本站不加载统计脚本。</p><h2>编辑原则</h2><p>区分论文主张、编辑解读与待验证假设。研究记录需注明来源、版本、预算和失败案例。更正保留在 GitHub 提交历史中。</p><h2>参与团队</h2><p>欢迎论文领读者、复现实验者和行业实践者参与。首次贡献可从一条文献勘误开始。</p><a href="/community">查看参与方式 →</a></article>''',kind='AboutPage')
+page('/team','团队介绍与编辑原则','了解 RSI Club 的维护者、研究范围与投稿审校原则。',f'''<article><h1>关于 RSI Club</h1><p>我们围绕一个问题开展开放研究，AI 能否持续提升自己改进方法的能力？社区连接理论阅读、工程复现与跨境业务实验。</p><h2>项目维护</h2><p><a href="{git}">MARKmj ↗</a> · GitHub 仓库维护账号，负责网站版本与研究资料发布。内容以 RSI Club 名义整理，使用 AI 辅助检索和撰写。</p><h2 id="privacy">访问统计</h2><p>同意后，本站用标签页内的随机会话编号记录页面、来源分类、推广代号、点击、可见时长和滚动深度。30 分钟无活动后重新计次，事件保存在 Cloudflare D1，按日清理超过 90 天的数据。分析表不保存 IP、原始来源、搜索词或表单内容。汇总可能用于 AI 分析。浏览器 DNT 或 GPC 开启时停用。</p><button id="privacyReset">撤回或重选统计偏好</button><h2>编辑原则</h2><p>区分论文主张、编辑解读与待验证假设。研究记录需注明来源、版本、预算和失败案例。更正保留在 GitHub 提交历史中。</p><h2>参与团队</h2><p>欢迎论文领读者、复现实验者和行业实践者参与。首次贡献可从一条文献勘误开始。</p><a href="/community">查看参与方式 →</a></article>''',kind='AboutPage')
 page('/community','社区讨论与投稿','在 GitHub Discussions 发起提问、分享复现与提交研究建议。',f'''<article><h1>加入研究社区</h1><p>公开阅读，无需注册。发帖和回复使用 GitHub 账号。</p><a class="btn" href="{dis}">浏览全部讨论 ↗</a><h2>公开讨论</h2>{topics}<h2>本期议题</h2><p>如果评估器也在自我更新，谁来判断系统真的变好了？请给出一个独立验证方案，以及它可能失效的条件。</p><a data-event="discussion_open" href="{dis}/new/choose">发起主题 ↗</a><h2>提交复现报告</h2><p>请写明原文链接、模型版本、对照组、资源预算、失败次数与结果。隐去客户身份、账号凭据及未公开经营数据。</p><a href="{git}/issues/new">报告文献错误 ↗</a>　<a href="{git}/pulls">贡献研究资料 ↗</a></article>''')
-items=''.join(f'<div class="item" data-g="{x[4]}" data-c="{x[2]}" data-y="{x[3]}"><small>#{x[0]} · {x[4]} · {x[3]} · 被引 {x[2]}</small><h3><a data-event="paper_open" href="{x[9]}">{e(x[6])} ↗</a></h3><small>{e(x[7])}</small><p>{e(x[8])}</p></div>' for x in rows)
+items=''.join(f'<div class="item" data-g="{x[4]}" data-c="{x[2]}" data-y="{x[3]}"><small>#{x[0]} · {x[4]} · {x[3]} · 被引 {x[2]}</small><h3><a data-event="paper_open" data-paper="{x[0]}" href="{x[9]}">{e(x[6])} ↗</a></h3><small>{e(x[7])}</small><p>{e(x[8])}</p></div>' for x in rows)
 opts=''.join('<option>'+v+'</option>' for v in dict.fromkeys(x[4] for x in rows))
 page('/library','AI RSI 文献库','检索 100 篇递归自我改进相关文献，按专题、被引量和年份浏览。','''<section><h1>研究文献库</h1><p>OpenAlex · 2026.12.20 快照。按专题与被引量选编，含预印本。问题为编辑拟定。</p><div class="line"><a data-event="export_csv" href="/RSI100.csv">下载 CSV ↓</a><a data-event="export_ris" href="/RSI100.ris">Zotero RIS ↓</a></div><div class="line"><input id="query" aria-label="检索" placeholder="搜索作者、标题、问题"><select id="topic" aria-label="专题"><option value="">全部专题</option>'''+opts+'''</select><select id="order" aria-label="排序"><option>综合排序</option><option>被引最多</option><option>最新发表</option></select></div><b id="total" aria-live="polite">100 篇</b><div id="papers">'''+items+'''</div></section><script>
 const box=document.querySelector('#papers'),a=[...box.children],q=document.querySelector('#query'),g=document.querySelector('#topic'),o=document.querySelector('#order');
@@ -77,17 +77,11 @@ if 'id="club-home"' not in k:
  k=k.replace('</head>', '<link rel="canonical" href="https://rsiclub.online/knowledge"><meta name="description" content="探索递归自我改进的命题、研究框架、机制、证据与边界。"></head>',1)
  knowledge.write_text(k)
 urls.append(base+'/knowledge')
-tracker="""<meta name="referrer" content="strict-origin"><script>
-if(location.hostname==='rsiclub.online' && navigator.doNotTrack!=='1' && !navigator.globalPrivacyControl &&
- [...new URLSearchParams(location.search).keys()].every(k=>/^utm_(source|medium|campaign|content|term)$/.test(k))){
- const stats=document.createElement('script');
- stats.src='https://harness.zhigouread.com/t/tracker.js';
- stats.dataset.site='rsiclub';stats.async=true;document.head.append(stats);
-}
-</script>"""
+tracker='<meta name="referrer" content="strict-origin"><script defer src="/measure.js"></script>'
 for file in p.glob('*.html'):
+ if file.name=='stats-backup.html':continue
  text=file.read_text()
- if 'harness.zhigouread.com/t/tracker.js' not in text:
+ if '/measure.js' not in text:
   file.write_text(text.replace('</head>',tracker+'</head>',1))
 (p/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{u}</loc></url>' for u in urls)+'</urlset>')
 (p/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n')
